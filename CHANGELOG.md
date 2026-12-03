@@ -6,6 +6,8 @@
 
 ---
 
+- 新增 `quanttide-tech/qtclass/`：量潮科技租户开仓，qtclass 记录量潮课堂的日常故事；README 租户约定同步
+
 - 移出 `plays/`、`scripts/`、`images/`、`shots/`（职场言情两章剧本、分镜、概念图、镜头）至 quanttide-profile-of-drama-production——影视制作档案归 drama 领域，`images/` 更名 `concepts/`（对齐分镜脚本的「概念图」叫法）
 - 移出 `panels/`（`1_咖啡厅重逢`、`2_雨夜未眠` 各四页分格）至 quanttide-comic-of-founder——漫画作品归创始人漫画作品仓
 - 编号命名规则定稿：`章_场_镜_名字` 对齐剧本——images 三张改 `1_2_3/6/9_*`，拍卡拆为场 2-镜 5~8 一镜一档，实拍参考改场级 `1_2_毛巾.MOV`，剧本补场 2 镜号表（十镜，只增不改），租户约定入规则
