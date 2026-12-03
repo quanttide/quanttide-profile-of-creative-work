@@ -6,7 +6,7 @@
 
 ---
 
-- 新增 `quanttide-tech/qtclass/plays/1-第一条反馈.md`：课堂日常故事改写为剧本，第一幕《第一条反馈》（建群→迎新→立目标→两小时达成→首晚玩法讨论）；qtclass 说明同步为剧本写法
+- 新增 `quanttide-tech/qtclass/plays/1-第一条反馈.md`：课堂日常故事改写为剧本，第一幕《第一条反馈》（观众视角：空群→只有欢迎声→下战书→两小时空场→老师的游戏是坏的）；qtclass 说明同步为剧本写法
 
 - 新增 `quanttide-tech/qtclass/`：量潮科技租户开仓，qtclass 记录量潮课堂的日常故事；README 租户约定同步
 
