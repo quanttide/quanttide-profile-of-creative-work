@@ -6,6 +6,8 @@
 
 ---
 
+- 新增 `quanttide-tech/qtclass/plays/1-第一条反馈.md`：课堂日常故事改写为剧本，第一幕《第一条反馈》（建群→迎新→立目标→两小时达成→首晚玩法讨论）；qtclass 说明同步为剧本写法
+
 - 新增 `quanttide-tech/qtclass/`：量潮科技租户开仓，qtclass 记录量潮课堂的日常故事；README 租户约定同步
 
 - 移出 `plays/`、`scripts/`、`images/`、`shots/`（职场言情两章剧本、分镜、概念图、镜头）至 quanttide-profile-of-drama-production——影视制作档案归 drama 领域，`images/` 更名 `concepts/`（对齐分镜脚本的「概念图」叫法）
