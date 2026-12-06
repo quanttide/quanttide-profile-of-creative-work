@@ -7,6 +7,7 @@
 ---
 
 
+- `quanttide-tech/qtclass/` 改成宣传片工作区：README 改为《量潮课堂宣传片》，新增 `vibe-coding.md`（编程课的故事与叙事法，2026-12-06 课堂讨论整理）
 - 移出 `quanttide-founder/` 全目录（第一章拍摄底稿与镜号表、图稿三张与提示词 md、拍卡四篇与实拍参考 `1_2_毛巾.MOV`、重生开场图、工作区 README）至 quanttide-profile-of-drama-production——影视制作档案归 drama 领域，本仓只留 `quanttide-tech/qtclass/`
 - 新增 `quanttide-tech/qtclass/`：量潮科技租户开仓，qtclass 记录量潮课堂的日常故事；README 租户约定同步
 
